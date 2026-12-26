@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Use TanStack Start file routes and semantic CSS tokens for the Polish landing page; this preserves SSR and a consistent visual system.
+- Quote requests are validated and stored through a public server function with the generated server-only Cloud client; no visitor can read submissions.
+- Notify the project owner only after successful storage, with a honeypot and submission-specific idempotency key; leads survive notification failures.
