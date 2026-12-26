@@ -1,6 +1,6 @@
 # polisa.one
 
-Strona ubezpieczenia psa i kota w PZU korzysta z treści w `src/content/pies-i-kot.json`. Widok domyślny to Piórko. Do porównania dopisz do adresu `?wyglad=slonce`, `?wyglad=po-kapieli` lub `?wyglad=piorko`.
+Strona ubezpieczenia psa i kota w PZU korzysta z treści w `src/content/pies-i-kot.json`. Widok domyślny to Po kąpieli. Do porównania dopisz do adresu `?wyglad=slonce`, `?wyglad=po-kapieli` lub `?wyglad=piorko`.
 
 This project was built with [Lovable](https://lovable.dev).
 

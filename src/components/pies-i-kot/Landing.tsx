@@ -5,7 +5,7 @@ import { Comparison } from "./Comparison";
 import { QuoteForm } from "./QuoteForm";
 import { Intro, type Look } from "./Intro";
 
-const DOMYSLNY = "piorko";
+const DOMYSLNY = "po-kapieli";
 const { warunki, wylaczenia, faq, dokumenty, stopka } = content;
 
 function Rules({ items }: { items: typeof warunki.punkty }) {
@@ -26,7 +26,7 @@ export function Landing() {
   useEffect(() => {
     function readLook() {
       const value = new URLSearchParams(location.search).get("wyglad");
-      setLook(value === "slonce" || value === "po-kapieli" ? value : DOMYSLNY);
+      setLook(value === "slonce" || value === "piorko" ? value : DOMYSLNY);
     }
     readLook();
     window.addEventListener("popstate", readLook);
