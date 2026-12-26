@@ -1,6 +1,6 @@
-# Łapa Ochrony
+# polisa.one
 
-Chcę landing page dla agencji ubezpieczeniowej sprzedającej ubezpieczenia psów i kotów.
+Strona ubezpieczenia psa i kota w PZU korzysta z treści w `src/content/pies-i-kot.json`. Widok domyślny to Piórko. Do porównania dopisz do adresu `?wyglad=slonce`, `?wyglad=po-kapieli` lub `?wyglad=piorko`.
 
 This project was built with [Lovable](https://lovable.dev).
 

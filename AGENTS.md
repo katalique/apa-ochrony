@@ -30,6 +30,6 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Application architecture
-- Use TanStack Start file routes and semantic CSS tokens for the Polish landing page; this preserves SSR and a consistent visual system.
+- Use TanStack Start file routes and semantic CSS tokens for the polisa.one landing page. Keep the shared copy in src/content/pies-i-kot.json and render the selected photography after hydration.
 - Quote requests are validated and stored through a public server function with the generated server-only Cloud client; no visitor can read submissions.
 - Notify the project owner only after successful storage, with a honeypot and submission-specific idempotency key; leads survive notification failures.

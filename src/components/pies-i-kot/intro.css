@@ -1,0 +1,512 @@
+.intro {
+  --p: 0;
+  --h: max(568px, 100svh);
+  --u: min(1vw, calc(var(--h) * 0.0053));
+  overflow: clip;
+  isolation: isolate;
+  position: relative;
+  background: var(--hero-bg);
+  color: var(--hero-ink);
+}
+.hero,
+.fact {
+  height: var(--h);
+  position: relative;
+}
+.hero header,
+.copy,
+.scene,
+.sunlight,
+.spray,
+.feather {
+  position: absolute;
+}
+.hero header,
+.copy,
+.fact > div {
+  z-index: 5;
+}
+.hero header {
+  inset: 3.4% var(--g) auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.mark {
+  display: flex;
+  align-items: center;
+  font-size: clamp(22px, 7vw, 32px);
+  font-weight: bold;
+  letter-spacing: -0.061em;
+  line-height: 1;
+}
+.mark svg {
+  width: 1.04em;
+  height: 1.02em;
+  margin-right: 0.22em;
+}
+.hero header a {
+  padding: 10px 0;
+  font-weight: bold;
+  letter-spacing: -0.02em;
+  font-size: clamp(14px, 4vw, 18px);
+}
+.copy {
+  left: var(--g);
+  right: var(--g);
+}
+.hero h1 {
+  font-size: calc(12.5 * var(--u));
+  letter-spacing: -0.05em;
+  line-height: 1.04;
+}
+.hero h1 span {
+  white-space: nowrap;
+}
+.hero h1 span:first-child {
+  display: block;
+}
+.hero h1 span:last-child {
+  font-size: 0.83em;
+}
+.intro img {
+  pointer-events: none;
+  user-select: none;
+}
+.scene {
+  width: 100%;
+  aspect-ratio: 1;
+  z-index: 1;
+  bottom: 0;
+  right: 0;
+}
+.pets {
+  width: 100%;
+}
+.fact {
+  display: grid;
+  align-content: center;
+  padding: 0 var(--g);
+}
+.fact > div {
+  position: relative;
+  padding-top: 6svh;
+}
+.fact h2 {
+  line-height: 1.05;
+  letter-spacing: -0.05em;
+  font-size: calc(8.7 * var(--u));
+}
+.amount {
+  display: block;
+  white-space: nowrap;
+  width: max-content;
+  letter-spacing: -0.045em;
+  line-height: 1.04;
+  margin: 0.04em 0 0.11em;
+  font-size: calc(35 * var(--u));
+}
+.amount span {
+  font-size: 0.36em;
+  letter-spacing: -0.05em;
+  margin-right: -0.25em;
+}
+.limit {
+  display: block;
+  max-width: 16em;
+  font:
+    400 calc(6 * var(--u))/1.18 Outfit,
+    sans-serif;
+  letter-spacing: -0.03em;
+  margin-top: 0.7em;
+  text-wrap: balance;
+}
+.fact p {
+  max-width: 28em;
+  margin-top: 1.45em;
+  padding-top: 1em;
+  border-top: 1px solid;
+  line-height: 1.38;
+}
+
+/* Piórko */
+[data-look="piorko"] .hero:before,
+[data-look="piorko"] .fact:before {
+  content: "";
+  position: absolute;
+  background: var(--accent-fill);
+}
+[data-look="piorko"] .hero:before {
+  inset: 0 0 39%;
+  clip-path: ellipse(104% 98% at 63% 0%);
+}
+[data-look="piorko"] .scene {
+  height: 61%;
+  top: 0;
+  clip-path: ellipse(104% 98% at 63% 0%);
+}
+[data-look="piorko"] .pets {
+  position: absolute;
+  bottom: 0;
+  width: min(100%, calc(var(--h) * 0.496));
+  left: 50%;
+  transform-origin: bottom;
+  transform: translateX(-50%) scale(calc(1 + 0.055 * var(--p)));
+}
+[data-look="piorko"] .copy {
+  top: 64%;
+  bottom: 6.5%;
+}
+[data-look="piorko"] .copy .action,
+[data-look="po-kapieli"] .copy .action {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+.feather {
+  z-index: 4;
+  width: calc(var(--u) * 21);
+  left: 74%;
+  top: calc(var(--h) * 0.137);
+  filter: drop-shadow(0 5px 5px #00392552);
+  transform: rotate(-18deg);
+}
+[data-look="piorko"] .fact:before {
+  inset: 0;
+  clip-path: ellipse(118% 100% at 85% 101%);
+}
+[data-look="piorko"] .amount {
+  font-size: calc(29 * var(--u));
+  margin: 0.07em 0 0.15em;
+}
+[data-look="piorko"] .amount span {
+  margin-right: -0.31em;
+}
+
+/* Słońce */
+[data-look="slonce"] .copy {
+  top: 14%;
+}
+[data-look="slonce"] h1 {
+  font-size: calc(12.6 * var(--u));
+  line-height: 1.01;
+}
+[data-look="slonce"] .copy .action {
+  margin-top: calc(8 * var(--u));
+}
+[data-look="slonce"] .scene {
+  width: min(102%, calc(var(--h) * 0.52));
+  bottom: 9%;
+  transform: translateY(calc(var(--p) * 1svh));
+}
+[data-look="slonce"] .pets {
+  mask-image: linear-gradient(transparent, black 3%, black 93.5%, transparent);
+}
+[data-look="slonce"] .scene:after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 100%;
+  height: 34%;
+  bottom: -27%;
+  right: 0;
+  background: linear-gradient(90deg, #ffdf69, #ff9621);
+  clip-path: polygon(42% 0, 100% 0, 100% 83%);
+  mask-image: linear-gradient(black, transparent 83%);
+}
+[data-look="slonce"] .fact:before {
+  content: "";
+  position: absolute;
+  inset: 9% -40% 6%;
+  background: var(--accent-fill);
+  transform: translateX(calc((1 - var(--p)) * 24vw)) skewY(12deg);
+}
+.sunlight {
+  z-index: 3;
+  top: calc(var(--h) * 0.43);
+  left: -80%;
+  height: calc(var(--h) * 0.74);
+  width: 240%;
+  pointer-events: none;
+  background: linear-gradient(
+    117deg,
+    transparent 21%,
+    #10ece564 32%,
+    #fffda157 52%,
+    #ffa1007a 68%,
+    transparent 82%
+  );
+  mix-blend-mode: soft-light;
+  mask-image: linear-gradient(transparent, black 31%, black 73%, transparent);
+  transform: translate(calc(var(--p) * 18vw), calc(var(--p) * 73svh)) skewY(15deg);
+}
+
+/* Po kąpieli */
+[data-look="po-kapieli"] .copy {
+  top: 13%;
+  bottom: 5%;
+}
+[data-look="po-kapieli"] h1 {
+  font-size: calc(17 * var(--u));
+  line-height: 1.02;
+  letter-spacing: -0.044em;
+}
+[data-look="po-kapieli"] h1 span:last-child {
+  display: block;
+}
+[data-look="po-kapieli"] .scene {
+  bottom: 6%;
+  width: min(100%, calc(var(--h) * 0.56));
+  mask-image: linear-gradient(transparent, black 5%, black 78%, transparent 99%);
+  transform: translateY(calc(var(--p) * 2svh));
+}
+.spray {
+  mask-image: linear-gradient(
+    transparent 16%,
+    black 21%,
+    black 53%,
+    transparent 59%,
+    transparent 91%,
+    black 96%
+  );
+  mix-blend-mode: screen;
+  z-index: 2;
+  pointer-events: none;
+  inset: 0;
+  overflow: hidden;
+}
+.spray img {
+  position: absolute;
+  mask-image: radial-gradient(ellipse closest-side, #000 69%, transparent 100%);
+  aspect-ratio: 1;
+  max-width: none;
+}
+.spray img:first-child {
+  width: 110%;
+  right: -31%;
+  top: 10%;
+  transform: translateY(calc(var(--p) * -19svh)) rotate(12deg);
+}
+.spray img:nth-child(2) {
+  width: 132%;
+  left: -60%;
+  top: 42%;
+  transform: translateY(calc(var(--p) * -12svh)) rotate(22deg);
+}
+.spray img:last-child {
+  width: 162%;
+  right: -44%;
+  top: 92%;
+  transform: translateY(calc(var(--p) * -10svh)) rotate(-17deg);
+}
+[data-look="po-kapieli"] .fact h2 {
+  font-size: calc(10.2 * var(--u));
+}
+[data-look="po-kapieli"] .amount {
+  font-size: calc(45 * var(--u));
+  letter-spacing: -0.035em;
+  margin: 0 0 0.04em;
+}
+
+[data-look="po-kapieli"] header a {
+  background: var(--hero-bg);
+  box-shadow: 0 0 0 5px var(--hero-bg);
+}
+@media (max-width: 759px) and (min-aspect-ratio: 13/25) {
+  [data-look="slonce"] .scene,
+  [data-look="po-kapieli"] .scene {
+    mask-image: linear-gradient(90deg, transparent, black 9%);
+  }
+  [data-look="po-kapieli"] .scene {
+    mask-image:
+      linear-gradient(90deg, transparent, black 8%),
+      linear-gradient(transparent, black 5%, black 78%, transparent 99%);
+    mask-composite: intersect;
+  }
+}
+@media (max-width: 759px) and (max-height: 730px) {
+  .hero header {
+    top: 2%;
+  }
+  [data-look="slonce"] .scene {
+    bottom: 3%;
+    width: min(100%, calc(var(--h) * 0.56));
+  }
+  [data-look="po-kapieli"] .scene {
+    bottom: 5%;
+    width: min(100%, calc(var(--h) * 0.54));
+  }
+  .fact > div {
+    padding-top: 2svh;
+  }
+  .fact p {
+    margin-top: 1em;
+    padding-top: 0.8em;
+  }
+}
+@media (min-width: 760px) {
+  .intro {
+    --h: max(540px, min(100svh, 85vw));
+    --u: min(1vw, calc(var(--h) * 0.0172));
+  }
+  .hero header {
+    top: 5%;
+  }
+  .mark {
+    font-size: clamp(26px, 2.65vw, 42px);
+  }
+  .intro .hero .copy {
+    top: 51%;
+    transform: translateY(-50%);
+    bottom: auto;
+    right: auto;
+  }
+  .intro .hero .copy .action {
+    position: relative;
+    margin-top: calc(3.6 * var(--u));
+    min-height: 62px;
+    gap: 28px;
+    font-size: 19px;
+  }
+  .hero h1 span:last-child {
+    display: block;
+    font-size: 1em;
+  }
+  .fact {
+    justify-content: center;
+  }
+  .fact > div {
+    width: calc(54 * var(--u));
+    padding-top: min(7svh, 5vw);
+  }
+  .intro .fact h2 {
+    font-size: calc(4.5 * var(--u));
+  }
+  .intro .fact .amount {
+    font-size: calc(17 * var(--u));
+    margin: 0 0 0.04em;
+  }
+  .limit {
+    font-size: max(21px, calc(2.5 * var(--u)));
+    max-width: none;
+  }
+  .fact p {
+    max-width: 100%;
+    font-size: clamp(17px, 1.65vw, 24px);
+  }
+  [data-look="piorko"] .hero:before {
+    inset: 0 43% 0 0;
+    clip-path: ellipse(88% 65% at 8% 35%);
+  }
+  [data-look="piorko"] .scene {
+    height: 100%;
+    width: 57%;
+    left: 0;
+    clip-path: ellipse(88% 65% at 8% 35%);
+  }
+  [data-look="piorko"] .pets {
+    width: min(50vw, 85svh);
+    bottom: 0;
+    left: -2%;
+    transform: scale(calc(1 + 0.055 * var(--p)));
+  }
+  [data-look="piorko"] .copy {
+    left: 56.5%;
+  }
+  [data-look="piorko"] h1 {
+    font-size: calc(6 * var(--u));
+    line-height: 1.05;
+  }
+  [data-look="piorko"] h1 span:nth-child(2) {
+    font-size: 1.32em;
+  }
+  .feather {
+    width: calc(11 * var(--u));
+    left: 36%;
+    top: calc(var(--h) * 0.12);
+  }
+  [data-look="piorko"] .fact:before {
+    clip-path: ellipse(98% 99% at 82% 100%);
+  }
+  [data-look="slonce"] h1 {
+    font-size: calc(6.45 * var(--u));
+    line-height: 0.98;
+  }
+  [data-look="slonce"] h1 span:nth-child(2) {
+    font-size: 1.38em;
+  }
+  [data-look="slonce"] .scene {
+    width: min(54vw, 93svh);
+    bottom: 6%;
+  }
+  [data-look="slonce"] .pets {
+    mask-image:
+      linear-gradient(90deg, transparent, black 6%),
+      linear-gradient(transparent, black 3%, black 93.5%, transparent);
+    mask-composite: intersect;
+  }
+  [data-look="slonce"] .scene:before {
+    position: absolute;
+    content: "";
+    inset: -12% 0 -24% -44%;
+    background: linear-gradient(90deg, white, #55ede8 30%, #ffea70 62%, #ff9827);
+    clip-path: polygon(0 2%, 100% 32%, 100% 97%, 0 47%);
+    mask-image: linear-gradient(90deg, transparent, black 34%);
+    z-index: -1;
+  }
+  [data-look="slonce"] .fact:before {
+    inset: 11% -30% 0%;
+    transform: translateX(calc((1 - var(--p)) * 16vw)) skewY(6deg);
+  }
+  [data-look="po-kapieli"] .scene {
+    width: min(56vw, 100svh);
+    bottom: 0;
+    mask-image: linear-gradient(90deg, transparent 3%, black 13%);
+  }
+  [data-look="po-kapieli"] .pets {
+    mask-image: linear-gradient(transparent, black 4%, black 85%, transparent 99%);
+  }
+  [data-look="po-kapieli"] h1 {
+    font-size: calc(7.97 * var(--u));
+    line-height: 0.95;
+  }
+  [data-look="po-kapieli"] h1 span:nth-child(2) {
+    font-size: 1.24em;
+  }
+  .spray img:first-child {
+    width: 65%;
+    top: -11%;
+    right: -11%;
+  }
+  .spray img:nth-child(2) {
+    width: 84%;
+    left: 27%;
+    top: 29%;
+  }
+  .spray img:last-child {
+    width: 99%;
+    right: -54%;
+    top: 56%;
+  }
+  .spray {
+    mask-image:
+      linear-gradient(90deg, transparent 46%, black 60%),
+      linear-gradient(
+        transparent 6%,
+        black 10%,
+        black 44%,
+        transparent 58%,
+        transparent 90%,
+        black 97%
+      );
+    mask-composite: intersect;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .intro {
+    --p: 1 !important;
+  }
+  .feather {
+    transform: rotate(-18deg) !important;
+  }
+}

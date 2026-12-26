@@ -1,0 +1,273 @@
+{
+  "title": "Ubezpieczenie psa i kota w PZU: zakres, limity, wyłączenia",
+  "description": "Cztery warianty PZU Dla Psa i Kota: sumy na leczenie, limity, udział własny 20%, karencja 60 dni i sytuacje, w których PZU nie zapłaci.",
+  "h1": "Ubezpieczenie psa i kota w PZU",
+  "przyciskZakres": "Sprawdź zakres ochrony",
+  "przyciskOferta": "Poproś o ofertę",
+  "zwrot": {
+    "od": "PZU zwraca",
+    "liczba": "do 80%",
+    "co": "kosztów leczenia,",
+    "granica": "najwyżej do sumy z wybranego wariantu.",
+    "karencja": "Przy nowej umowie karencja na leczenie chorób trwa 60 dni. Nie ma jej, gdy przedłużasz polisę bez przerwy."
+  },
+  "warunki": {
+    "h2": "Które zwierzęta PZU ubezpieczy",
+    "punkty": [
+      {
+        "t": "Wiek od 8 tygodni do 8 lat",
+        "d": "W dniu zakupu zwierzę nie może mieć skończonych 8 lat. Przy przedłużeniu bez przerwy granicą jest 10 lat."
+      },
+      {
+        "t": "Książeczka zdrowia, paszport albo zarejestrowany czip",
+        "d": "Jeśli przepisy nakazują czip i wpis do krajowego rejestru, PZU też ich wymaga."
+      },
+      {
+        "t": "Rasowe i nierasowe",
+        "d": "PZU nie wyklucza żadnej rasy."
+      },
+      {
+        "t": "Bez polowań i walk",
+        "d": "Pies, który choć raz brał w nich udział, nie dostanie polisy."
+      }
+    ]
+  },
+  "rachunek": {
+    "h2": "Przykład zwrotu za leczenie",
+    "etykieta": "Rachunek za leczenie w zł",
+    "start": 4000,
+    "udzial": 0.2,
+    "zwrot": "PZU zwraca",
+    "wlasny": "Ty płacisz",
+    "warianty": [
+      {
+        "id": "standard",
+        "nazwa": "Standard",
+        "suma": 5000
+      },
+      {
+        "id": "plus",
+        "nazwa": "Plus",
+        "suma": 15000
+      },
+      {
+        "id": "super",
+        "nazwa": "Super",
+        "suma": 25000
+      },
+      {
+        "id": "premium",
+        "nazwa": "Premium",
+        "suma": 50000
+      }
+    ],
+    "standardChoroba": "W Standardzie na leczenie chorób jest najwyżej 1 000 zł z tej sumy.",
+    "uwaga": "To przykład dla kosztów objętych ochroną, gdy suma nie była jeszcze używana. Przy chorobie liczy się czas po 60 dniach karencji. Leki do podawania w domu i chemioterapia mają osobne limity, bez udziału własnego."
+  },
+  "warianty": {
+    "h2": "Cztery warianty obok siebie",
+    "lead": "Kwoty w tabeli to najwyższe wypłaty w ciągu 12 miesięcy. Przy OC kwota dotyczy każdego zdarzenia. Składka zależy między innymi od wariantu oraz gatunku, wieku, płci i masy zwierzęcia.",
+    "nazwy": [
+      "Standard",
+      "Plus",
+      "Super",
+      "Premium"
+    ],
+    "wiersze": [
+      {
+        "co": "Suma na leczenie",
+        "v": [
+          "5 000 zł",
+          "15 000 zł",
+          "25 000 zł",
+          "50 000 zł"
+        ]
+      },
+      {
+        "co": "Ile z tej sumy na chorobę",
+        "v": [
+          "1 000 zł",
+          "cała suma",
+          "cała suma",
+          "cała suma"
+        ]
+      },
+      {
+        "co": "Choroby przewlekłe",
+        "v": [
+          "nie",
+          "tak",
+          "tak",
+          "tak"
+        ]
+      },
+      {
+        "co": "Leki do podawania w domu",
+        "v": [
+          "1 000 zł",
+          "1 000 zł",
+          "1 000 zł",
+          "2 500 zł"
+        ]
+      },
+      {
+        "co": "Chemioterapia",
+        "v": [
+          "1 000 zł",
+          "1 000 zł",
+          "1 000 zł",
+          "1 000 zł"
+        ]
+      },
+      {
+        "co": "Profilaktyka, zęby i pielęgnacja u weterynarza",
+        "v": [
+          "nie",
+          "nie",
+          "nie",
+          "500 zł"
+        ]
+      },
+      {
+        "co": "Szkody, które zwierzę wyrządzi innym (OC), na każde zdarzenie",
+        "v": [
+          "nie",
+          "100 000 zł",
+          "100 000 zł",
+          "500 000 zł"
+        ]
+      },
+      {
+        "co": "Opieka nad zwierzęciem, gdy nagle trafisz do szpitala: do 70 zł dziennie, najwyżej 7 dni",
+        "v": [
+          "tak",
+          "tak",
+          "tak",
+          "tak"
+        ]
+      },
+      {
+        "co": "Szukanie zaginionego zwierzęcia, wydatki z 30 dni od zaginięcia",
+        "v": [
+          "nie",
+          "200 zł",
+          "200 zł",
+          "200 zł"
+        ]
+      },
+      {
+        "co": "Jedna konsultacja behawiorysty",
+        "v": [
+          "nie",
+          "500 zł",
+          "500 zł",
+          "500 zł"
+        ]
+      },
+      {
+        "co": "Koszty prawnika",
+        "v": [
+          "nie",
+          "nie",
+          "nie",
+          "100 000 zł"
+        ]
+      },
+      {
+        "co": "Koszty po śmierci zwierzęcia, jeśli przy zakupie nie miało 5 lat",
+        "v": [
+          "1 000 zł",
+          "1 000 zł",
+          "1 000 zł",
+          "1 000 zł"
+        ]
+      }
+    ],
+    "stopka": "Opieka zastępcza należy się przy pobycie w szpitalu od 2 dni, którego nie dało się przewidzieć z tygodniowym wyprzedzeniem, gdy nikt z domowników nie może zająć się zwierzęciem. Limity i zasady: OWU PZU Dla Psa i Kota, uchwała UZ/183/2026 z 28 lipca 2026 r. Sumy i skład pakietów: materiał PZU z lipca 2026 r."
+  },
+  "wylaczenia": {
+    "h2": "Kiedy PZU nie zapłaci",
+    "lead": "Trzy zasady dotyczą każdego wariantu. Pełna lista wyłączeń jest w OWU.",
+    "glowne": [
+      {
+        "t": "Choroba w pierwszych 60 dniach",
+        "d": "Tyle trwa karencja na leczenie chorób przy nowej umowie. Nie ma jej, gdy przedłużasz polisę bez przerwy."
+      },
+      {
+        "t": "20% kosztów leczenia",
+        "d": "To Twój udział własny. Nie dotyczy leków do domu, chemioterapii ani zabiegów z limitu 500 zł w Premium."
+      },
+      {
+        "t": "Brak zalecanych szczepień",
+        "d": "PZU nie ubezpiecza zwierząt bez aktualnych szczepień. U psa to wścieklizna, nosówka, parwowiroza, choroba Rubartha i parainfluenza. U kota wścieklizna, panleukopenia, herpeswiroza i kaliciwiroza."
+      }
+    ],
+    "tezNieTytul": "PZU nie zwraca też kosztów",
+    "tezNie": [
+      "rehabilitacji i protez",
+      "wizyt domowych weterynarza",
+      "sterylizacji i kastracji bez wskazań zdrowotnych",
+      "testów alergicznych",
+      "leczenia zaburzeń zachowania",
+      "witamin, suplementów i specjalnej karmy do domu",
+      "ciąży i porodu, poza powikłaniami ciąży",
+      "radioterapii"
+    ]
+  },
+  "faq": {
+    "h2": "Pytania o psa i kota",
+    "lista": [
+      {
+        "p": "Mój pies lub kot ma już chorobę przewlekłą. Czy PZU zapłaci za leczenie?",
+        "o": "W wariantach Plus, Super i Premium PZU zwraca koszty zaostrzenia choroby przewlekłej znanej przed początkiem ubezpieczenia. Zaostrzenie musi wystąpić w czasie trwania polisy i po karencji. Standard nie obejmuje chorób przewlekłych."
+      },
+      {
+        "p": "Czy mogę leczyć zwierzę u swojego weterynarza?",
+        "o": "OWU nie podają listy lecznic. Leczenie ma się odbywać w Polsce, na zlecenie i pod kontrolą lekarza weterynarii."
+      },
+      {
+        "p": "Co z chorobą po ugryzieniu kleszcza?",
+        "o": "PZU odpowiada za leczenie chorób wywołanych przez kleszcza. Nie zwraca kosztów usunięcia kleszcza, leczenia przeciw pchłom ani leczenia, które wynika z zaniedbania ochrony przed pasożytami."
+      },
+      {
+        "p": "Pies ugryzł kogoś, gdy był pod opieką sąsiadki. Czy OC działa?",
+        "o": "Tak, w wariantach z OC, jeśli zgodnie z prawem odpowiadasz za tę szkodę. Ochrona obejmuje czas, gdy zwierzęciem opiekuje się ktoś bliski albo osoba, której powierzasz je na chwilę. Szkody wyrządzone Twoim bliskim są wyłączone."
+      },
+      {
+        "p": "Czy polisa działa za granicą?",
+        "o": "Leczenie, opieka zastępcza i koszty prawnika działają w Polsce. OC i koszty po śmierci zwierzęcia działają w całej Europie."
+      }
+    ]
+  },
+  "oferta": {
+    "h2": "Poproś o ofertę",
+    "lead": "Formularz nie jest zakupem. Nie zawierasz przez niego umowy i nic nie płacisz.",
+    "administrator": "Administratorem danych jest Inter - Asekuracja Katarzyna Cierlińska, NIP 8981958800."
+  },
+  "dokumenty": {
+    "h2": "Dokumenty PZU",
+    "lista": [
+      {
+        "tytul": "Ogólne warunki ubezpieczenia PZU Dla Psa i Kota",
+        "co": "Pełne zasady: definicje, wyłączenia, limity i terminy. 18 stron.",
+        "url": "https://www.pzu.pl/_fileserver/item/1574099"
+      },
+      {
+        "tytul": "Dokument o produkcie PZU Dla Psa i Kota",
+        "co": "Skrót na dwóch stronach. Od niego najłatwiej zacząć.",
+        "url": "https://www.pzu.pl/_fileserver/item/1574098"
+      },
+      {
+        "tytul": "Strona PZU o ubezpieczeniu psa i kota",
+        "co": "Opis produktu i aktualne wersje obu dokumentów.",
+        "url": "https://www.pzu.pl/dla-ciebie-i-rodziny/majatek-podroze-oc/dom-i-mieszkanie/ubezpieczenie-dla-psa-i-kota"
+      }
+    ]
+  },
+  "stopka": {
+    "opis": "Stronę prowadzi agent ubezpieczeniowy działający na rzecz wielu zakładów ubezpieczeń. Materiał marketingowy. O zakresie ochrony decydują ogólne warunki ubezpieczenia i treść polisy.",
+    "firma": "Inter - Asekuracja Katarzyna Cierlińska",
+    "nip": "NIP 8981958800",
+    "rejestr": "Numer w rejestrze agentów 11208112/A"
+  }
+}
