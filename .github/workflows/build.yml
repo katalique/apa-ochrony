@@ -3,21 +3,33 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+env:
+  NITRO_APP_BASE_URL: /apa-ochrony/
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: 20
-          cache: "npm"
+          node-version: 26
+          package-manager-cache: false
       - name: Install dependencies
         run: npm install
+      - name: Switch build to static HTML
+        run: |
+          sed -i 's|^export default defineConfig({|&\n  vite: { base: process.env.NITRO_APP_BASE_URL },|' vite.config.ts
+          sed -i 's|^  tanstackStart: {|&\n    prerender: { enabled: true, crawlLinks: false },|' vite.config.ts
       - name: Build project
         run: npm run build
+      - name: Prepare files
+        run: |
+          cp -r .output/public out
+          cp -r ".output/public$NITRO_APP_BASE_URL." out || true
+          test -f out/index.html
+          find out -name '*.html' -o -name '*.js' | xargs sed -i -E "s#/__l5e/assets-v1/[^/]+/#$NITRO_APP_BASE_URL#g; s#([\"\`])/favicon#\1${NITRO_APP_BASE_URL}favicon#g"
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
         with:
